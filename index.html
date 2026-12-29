@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neto FM</title>
+<meta name="claude:search" content="Site da web rádio Neto FM, com player para ouvir a transmissão, espaço para patrocinadores e anunciantes. Visual amarelo e azul com bolhas coloridas, tirado da logo. Também: site de rádio online, radio station website, web radio landing page.">
+<meta name="description" content="Neto FM, a sua web rádio. Tá na Neto, tá demais!">
+<meta name="theme-color" content="#f8c800"><meta property="og:title" content="Neto FM"><meta property="og:description" content="Tá na Neto, tá demais! Aperte o play e ouça.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Condensed:wght@700;800&family=Encode+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--sun:#f8c800;--blue:#0858b0;--sky:#38a8f0;--navy:#022b5f;--hot:linear-gradient(100deg,#f4459a,#ff8a4c 60%,#ffc928);
+--paper:light-dark(#fff,#04214a);--ink:light-dark(#022b5f,#eaf5ff);--field:light-dark(#e6f4ff,#0a3470);--line:light-dark(#5b8fc4,#5fa4e2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--navy);color:var(--ink);font:16px/1.55 "Encode Sans",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Encode Sans Semi Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:22px}p{margin:0;max-width:60ch}
+.band{position:relative;padding:clamp(48px,7vw,96px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
+a{color:inherit}button,input,textarea{font:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--focus,#f4459a);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:0;border-radius:99px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#0858b0}.note{font-size:14px}[hidden]{display:none!important}
+
+/* animações */
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+@keyframes flo{50%{transform:translateY(-14px)}}
+@keyframes ring{0%{box-shadow:0 0 0 0 #f4459a88}100%{box-shadow:0 0 0 26px #f4459a00}}
+@keyframes shine{to{background-position:200% 0}}
+.hero .top>div:first-child>*{animation:up .7s both}.hero .top>div:first-child>*:nth-child(2){animation-delay:.08s}.hero .top>div:first-child>*:nth-child(3){animation-delay:.16s}.hero .top>div:first-child>*:nth-child(4){animation-delay:.24s}.hero .top>div:first-child>*:nth-child(n+5){animation-delay:.32s}
+.wall figure{animation:pop .6s both,flo 6s ease-in-out 1s infinite}.wall figure:nth-child(2){animation-delay:.1s,1.6s}.wall figure:nth-child(3){animation-delay:.2s,2.2s}.wall figure:nth-child(4){animation-delay:.3s,2.8s}.wall figure:nth-child(5){animation-delay:.4s,3.4s}.wall figure:nth-child(6){animation-delay:.5s,4s}.wall .fade img,.wall .fade figcaption{opacity:0}
+.hero .play{animation:ring 1.8s ease-out infinite}
+.deco .dt,.deco .nt{animation:flo 5s ease-in-out infinite}.deco .dt:nth-child(4){animation-duration:7s}.deco .nt:nth-child(7){animation-duration:6s;animation-delay:-2s}
+.hlogo{animation:flo 4s ease-in-out infinite}
+.pill{background:linear-gradient(90deg,#f8c800,#ffe36b,#f8c800);background-size:200% 100%;animation:shine 3s linear infinite}
+.card .cv{transition:transform .5s}.card:hover .cv{transform:scale(1.04)}.card{box-shadow:0 0 0 #0000;transition:transform .2s,box-shadow .2s}.card:hover{box-shadow:0 18px 40px #022b5f33}
+.row figure img{transition:transform .5s}.row figure:hover img{transform:scale(1.08)}
+.eq i{animation:eq .9s ease-in-out infinite alternate;opacity:.55}.on .eq i{opacity:1}
+.top5 li{transition:background .2s,padding .2s}.top5 li:hover{background:#ffffff10;padding-left:8px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.deco{position:absolute;inset:0;pointer-events:none;overflow:hidden}.deco .blob{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#6cc6ff,#38a8f0 45%,#0858b0);opacity:.45}.deco .dt{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#8fd6ff,#38a8f0 50%,#0858b0);box-shadow:0 8px 20px #0005;z-index:3}.deco .hot{background:linear-gradient(120deg,#f4459a,#ff8a4c 60%,#ffd84a)}.deco .nt{position:absolute;aspect-ratio:2/3;z-index:3;filter:drop-shadow(0 4px 8px #0006)}.deco .nt svg{width:100%;height:100%}@media(max-width:640px){.deco .dt,.deco .nt{display:none}}
+.hero .edge path:first-child{fill:#38a8f0}.hero .btn{background:#f8c800;color:#022b5f}.hero{background:radial-gradient(circle at 80% 20%,#1d74d0,#0a4a9c 38%,#022b5f 75%);color:#fff;--focus:#f8c800;padding:0 max(5vw,18px) clamp(50px,7vw,90px);overflow:hidden;position:relative}
+.hero .in{position:relative;z-index:1}nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;padding:16px 0;position:relative;z-index:2}
+nav b{font:800 26px/1 "Encode Sans Semi Condensed",sans-serif;margin-right:auto;color:#f8c800}
+nav a{min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:clamp(12px,3vw,48px);position:relative;z-index:1}
+h1{font-size:clamp(42px,6.4vw,82px);letter-spacing:-.015em}
+.hlogo{display:block;width:150px;height:auto;margin:4px 0 14px -8px;filter:drop-shadow(0 10px 18px #0007)}.pill{display:inline-block;background:#f8c800;color:#022b5f;font-weight:700;font-size:15px;padding:7px 16px;border-radius:99px;margin-bottom:18px}h1 {color:#fff}.hero .lead{color:#d6ebff}.lead{font-size:clamp(17px,1.7vw,20px);margin:18px 0 28px;max-width:34ch}
+.pic{position:relative;aspect-ratio:1/0.92}.wall{position:absolute;inset:4% 0 4% 6%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:14px;border-radius:32px;background:#ffffff12;outline:2px solid #ffffff22;align-content:center}.wall figure{margin:0;position:relative;border-radius:22px;overflow:hidden}.wall figcaption{position:absolute;inset:auto 0 0;padding:28px 10px 9px;background:linear-gradient(#0000,#022b5fee);font:800 clamp(13px,1.3vw,17px)/1.1 "Encode Sans Semi Condensed",sans-serif;color:#fff;transition:opacity .6s}.wall img{transition:opacity .6s;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;box-shadow:0 18px 40px #000a;outline:3px solid #ffffff22;display:block}.pic .logo{display:none;position:absolute;left:-6%;bottom:-8%;width:46%;height:auto;filter:drop-shadow(0 12px 22px #022b5f66);z-index:2}
+.ball{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#6cc6ff,#38a8f0 40%,#0858b0);animation:bob 7s ease-in-out infinite alternate}
+.ball.p{background:linear-gradient(120deg,#f4459a,#ff8a4c 60%,#ffd84a)}
+@keyframes bob{to{transform:translateY(-22px)}}
+.player{display:flex;align-items:center;gap:18px}
+.play{flex:none;width:92px;height:92px;border-radius:50%;border:0;background:var(--hot);display:grid;place-items:center;box-shadow:0 8px 0 #01183a,0 0 40px #f4459a66;transition:transform .15s}
+.play:hover{transform:scale(1.05)}.play:active{transform:translateY(4px)}
+.play svg{width:42px;height:42px;fill:var(--navy)}
+.play .b,.on .play .a{display:none}.on .play .b{display:block}
+.player strong{display:block;font:800 21px/1.2 "Encode Sans Semi Condensed",sans-serif}
+.eq{display:flex;align-items:flex-end;gap:4px;height:26px;margin-top:8px}
+.eq i{width:6px;height:100%;border-radius:3px;background:#f8c800;transform:scaleY(.2);transform-origin:bottom}
+.on .eq i{animation:eq .7s ease-in-out infinite alternate}
+@keyframes eq{to{transform:scaleY(1)}}
+.vol{display:flex;align-items:center;gap:12px;margin-top:20px;font-weight:600}.vol input{width:150px;height:44px;accent-color:#f8c800}
+.msg{margin-top:8px;min-height:24px;font-weight:600}
+.edge{display:none;position:absolute;left:0;bottom:-1px;width:100%;height:clamp(60px,10vw,140px);display:block}
+@media(max-width:640px){.pic{aspect-ratio:1/0.8;overflow:hidden;border-radius:26px}.wall{inset:0}.pic .logo{left:2%;bottom:2%;width:42%}nav{gap:0 18px}nav b{width:100%;padding-top:4px}.top{grid-template-columns:minmax(0,1fr)}.pic{order:-1;width:100%}.hero{padding-bottom:56px}h1{font-size:clamp(40px,12.5vw,60px)}}
+</style>
+<header class="hero" id="inicio"><div class="deco" aria-hidden="true"><i class="blob" style="width:620px;height:620px;left:-220px;top:-260px"></i><i class="blob" style="width:420px;height:420px;left:30%;bottom:-260px;opacity:.35"></i><i class="dt hot" style="width:64px;height:64px;left:44%;top:70%"></i><i class="dt" style="width:34px;height:34px;left:40%;top:14%"></i><i class="dt" style="width:22px;height:22px;left:47%;top:84%"></i><span class="nt" style="left:43%;top:36%;width:42px;color:#f8c800"><svg viewBox="0 0 60 90" aria-hidden="true"><path d="M22 4v58a14 11 0 1 1-6-9V20l34-8v40a14 11 0 1 1-6-9V4z" fill="currentColor"/></svg></span><span class="nt" style="left:48%;top:56%;width:28px;color:#8fd6ff"><svg viewBox="0 0 60 90" aria-hidden="true"><path d="M22 4v58a14 11 0 1 1-6-9V20l34-8v40a14 11 0 1 1-6-9V4z" fill="currentColor"/></svg></span></div><div class="in">
+<nav aria-label="Principal"><b>Neto FM</b><a href="#programacao" data-grade hidden>Programação</a><a href="#pedidos" data-zap hidden>Pedidos</a><a href="#noticias">Notícias</a><a href="#artistas">Artistas</a><a href="#patrocinadores">Patrocinadores</a><a href="#anuncie">Anuncie</a></nav>
+<div class="top">
+<div>
+<img class="hlogo" src="logo-n.webp" width="576" height="515" alt=""><span class="pill">Do Brasil para toda a América Latina</span><h1>Neto FM, tá demais!</h1>
+<p class="lead">Sertanejo, reggaeton, corridos e os maiores hits, o dia inteiro. Aperte o play e deixe tocar.</p>
+<div class="player" data-player>
+<button class="play" id="play" aria-label="Ouvir a Neto FM"><svg class="a" viewBox="0 0 24 24"><path d="M7 3.8v16.4c0 .9 1 1.4 1.7.9l12-8.2c.7-.4.7-1.4 0-1.8l-12-8.2C8 2.400 7 2.900 7 3.800z"/></svg><svg class="b" viewBox="0 0 24 24"><rect x="5" y="3.500" width="5" height="17" rx="1.500"/><rect x="14" y="3.500" width="5" height="17" rx="1.500"/></svg></button>
+<div><span class="stat">Web rádio</span><strong class="now">Neto FM</strong><div class="eq" aria-hidden="true"></div></div>
+</div>
+<label class="vol" for="vol">Volume <input id="vol" type="range" min="0" max="100" value="80"></label>
+<p class="msg" id="msg" role="status"></p>
+<a class="btn" id="direct" hidden>Abrir a transmissão</a>
+</div>
+<div class="pic"><span class="ball p" style="width:13%;aspect-ratio:1;left:1%;top:3%"></span><span class="ball" style="width:9%;aspect-ratio:1;right:3%;top:5%;animation-delay:-3s"></span><span class="ball" style="width:6%;aspect-ratio:1;left:4%;bottom:3%;animation-delay:-5s"></span><div class="wall" id="wall" aria-label="Artistas da Neto"><figure><img alt=""><figcaption></figcaption></figure><figure><img alt=""><figcaption></figcaption></figure><figure><img alt=""><figcaption></figcaption></figure><figure><img alt=""><figcaption></figcaption></figure><figure><img alt=""><figcaption></figcaption></figure><figure><img alt=""><figcaption></figcaption></figure></div><img class="logo" src="logo-n.webp" width="576" height="515" alt="Logo da Neto FM: letra N amarela sobre bolhas azuis com notas musicais"></div>
+</div></div>
+<svg class="edge" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true"><path fill="#38a8f0" d="M0 60C90 0 210 10 290 62s170 60 260 8 220-50 300 10 210 40 350-40v100H0z"/><path fill="#0858b0" d="M0 100c110-50 200-30 290 8s190 20 290-18 190-20 280 16 210 20 340-40v74H0z"/></svg>
+</header>
+
+<style>
+.prog{background:#0858b0;color:#fff;--focus:#f8c800}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button{min-height:46px;padding:8px 20px;border-radius:99px;border:2px solid #8fd0ff;background:none;color:#fff;font-weight:700}
+.tabs button[aria-pressed=true]{background:#fff;border-color:#fff;color:#022b5f}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));column-gap:48px}
+.grid li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid #4c92d8;align-items:baseline}
+.grid time{font:700 20px/1.2 "Encode Sans Semi Condensed",sans-serif;white-space:nowrap}
+.grid p{color:#dcefff}.grid li.live{background:#f8c800;color:#022b5f;border-color:#f8c800;border-radius:22px;padding:18px 20px;margin:8px -8px}
+.live p{color:#022b5f}.live h3::after{content:"agora";font:700 14px/1 "Encode Sans",sans-serif;background:#022b5f;color:#fff;border-radius:99px;padding:5px 11px;margin-left:10px;display:inline-block;vertical-align:3px}
+.prog .note{margin-top:24px;color:#dcefff}
+</style>
+<section class="band prog" id="programacao" data-grade hidden><div class="in">
+<div class="head"><h2>Programação da Neto</h2><div class="tabs" id="tabs"></div></div>
+<ul class="grid" id="grid"></ul>
+<p class="note">Programas e horários de exemplo. Horário de Brasília.</p>
+</div></section>
+
+<style>
+.ask{background:var(--paper)}.ask .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}form .w{grid-column:1/-1}
+form label{font-weight:600;display:block}form input,form textarea{display:block;width:100%;margin-top:6px;padding:12px 16px;min-height:50px;border:2px solid var(--line);border-radius:16px;background:var(--field);color:var(--ink);resize:vertical}
+form .btn{background:#f8c800;color:#022b5f}form .btn:hover{background:#ffdb45}
+.disc{position:relative;width:min(100%,460px);aspect-ratio:1;margin:auto;border-radius:50%;background:radial-gradient(circle,#0000 0 24%,#0003 24.200% 25%,#0000 25.200%),repeating-radial-gradient(circle,#022b5f 0 5px,#0a3d7d 6px 7px);box-shadow:0 0 0 14px #38a8f0}
+.disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,#fff0,#9ad6ff55 22deg,#fff0 48deg 180deg,#9ad6ff44 204deg,#fff0 230deg)}
+.disc div{position:absolute;inset:24%;border-radius:50%;background:var(--hot);color:#022b5f;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:17% 8%;overflow:hidden}
+.disc div::after{content:"";position:absolute;width:9%;aspect-ratio:1;border-radius:50%;background:var(--paper);top:45.500%}
+.disc strong,.disc span{max-width:100%;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow-wrap:anywhere}
+.disc strong{font:800 clamp(14px,1.9vw,21px)/1.1 "Encode Sans Semi Condensed",sans-serif}.disc span{font-size:13px;line-height:1.25;font-weight:600}
+@media(max-width:640px){.ask .in{grid-template-columns:minmax(0,1fr)}.disc{width:82%;order:-1}.disc strong{font-size:16px}}
+@media(max-width:420px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ask" id="pedidos" data-zap hidden><div class="in">
+<div><h2>Peça a sua música</h2>
+<form id="form">
+<label class="w" for="song">Música e artista<input id="song" required maxlength="80" autocomplete="off"></label>
+<label for="name">Seu nome<input id="name" required maxlength="40" autocomplete="given-name"></label>
+<label for="city">Sua cidade<input id="city" maxlength="40" autocomplete="address-level2"></label>
+<label class="w" for="note">Recado para o ar<textarea id="note" rows="2" maxlength="200"></textarea></label>
+<button class="btn w" id="send">Copiar meu pedido</button>
+<p class="w" id="fmsg" role="status"></p></form></div>
+<div class="disc" aria-hidden="true"><div><strong id="lsong">Sua música aqui</strong><span id="lname">na Neto FM</span></div></div>
+</div></section>
+
+<style>
+dialog{border:0;padding:0;border-radius:30px;width:min(720px,calc(100% - 24px));max-height:calc(100% - 40px);background:var(--paper);color:var(--ink);box-shadow:0 30px 80px #000a}
+dialog::backdrop{background:#01183acc;backdrop-filter:blur(4px)}
+dialog[open]{animation:pop .3s both}
+.dh{position:relative;aspect-ratio:16/9;background:#022b5f center 20%/cover;display:flex;align-items:flex-end;padding:22px}
+.dh::after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(#0000,#022b5fee)}
+.dh span{position:absolute;top:16px;left:16px;z-index:1;background:#f8c800;color:#022b5f;font-weight:700;font-size:14px;padding:6px 14px;border-radius:99px}
+.dh h3{position:relative;z-index:1;color:#fff;font-size:clamp(24px,4vw,34px)}
+.db{padding:24px 26px 28px;display:grid;gap:14px;overflow:auto}.db p{font-size:17px;max-width:none}
+.db small{font-size:14px;color:light-dark(#4a6a8f,#9fc3e8)}.db small a{color:inherit}
+.x{position:absolute;top:12px;right:12px;z-index:2;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:#022b5f;font-size:24px;line-height:1;box-shadow:0 4px 14px #0005}
+.card{cursor:pointer;text-align:start;border:0;padding:0;font:inherit}
+</style>
+<dialog id="ler"><button class="x" id="fechar" aria-label="Fechar">×</button><div class="dh" id="dh"><span id="dtag"></span><h3 id="dt"></h3></div><div class="db"><div id="dtxt" style="display:grid;gap:14px"></div><small id="dsrc"></small></div></dialog>
+<style>
+.tick{background:#022b5f;color:#fff;overflow:hidden;padding:16px 0;border-block:4px solid #f8c800}
+.tick div{display:flex;width:max-content;animation:tk 38s linear infinite}.tick span{font:800 clamp(20px,2.4vw,28px)/1 "Encode Sans Semi Condensed",sans-serif;padding:0 26px;white-space:nowrap}
+.tick span:nth-child(even){color:#f8c800}@keyframes tk{to{transform:translateX(-50%)}}
+</style>
+<div class="tick" aria-hidden="true"><div><span>Tá na Neto, tá demais!</span><span>Sertanejo</span><span>Reggaeton</span><span>Corridos</span><span>Do Brasil para toda a América Latina</span><span>Ao vivo 24 horas</span><span>Tá na Neto, tá demais!</span><span>Sertanejo</span><span>Reggaeton</span><span>Corridos</span><span>Do Brasil para toda a América Latina</span><span>Ao vivo 24 horas</span></div></div>
+
+<style>
+.news{background:var(--paper)}.news .head{margin-bottom:30px}.news .head p{color:inherit}
+.nwrap{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:var(--field);color:var(--ink);text-decoration:none;transition:transform .15s}
+.card:hover{transform:translateY(-4px)}.card:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.cv{position:relative;min-height:150px;display:flex;align-items:flex-end;padding:18px;overflow:hidden;color:#022b5f}
+.cv b{position:relative;font:800 clamp(24px,3vw,34px)/1 "Encode Sans Semi Condensed",sans-serif;max-width:90%}
+.cv i{position:absolute;border-radius:50%;background:#ffffff59}
+.cv.ph b{color:#fff;text-shadow:0 2px 12px #000a}.cv.ph i{display:none}.cv.ph::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(#0000,#022b5fcc)}.cv.ph b,.cv.ph span{z-index:1}
+.cv span{position:absolute;top:14px;left:14px;background:#022b5f;color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px}
+.cb{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}.cb h3{font-size:21px}.cb p{font-size:15px}
+.cb small{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;color:light-dark(#0858b0,#8fd0ff)}
+.card:first-child .cv{min-height:250px}.card:first-child h3{font-size:clamp(24px,2.6vw,30px)}
+.top5{background:#022b5f;color:#fff;border-radius:30px;padding:26px 24px 22px}.top5 h3{color:#f8c800;font-size:26px;margin-bottom:6px}
+.top5 ol{list-style:none;margin:10px 0 0;padding:0}.top5 li{display:grid;grid-template-columns:46px minmax(0,1fr);align-items:center;padding:12px 0;border-top:1px solid #1d4a85}
+.top5 li em{font:800 30px/1 "Encode Sans Semi Condensed",sans-serif;color:#38a8f0;font-style:normal}.top5 li:first-child em{color:#f8c800}
+.top5 strong{display:block;line-height:1.2}.top5 span{font-size:14px;color:#cfe6ff}.top5 a{color:#cfe6ff}
+@media(max-width:860px){.nwrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.card:first-child{display:flex}}
+</style>
+<section class="band news" id="noticias"><div class="in">
+<div class="head"><div><h2>Neto Notícias</h2><p>O que rola no mundo da música, do Brasil e da América Latina.</p></div></div>
+<div class="nwrap"><div class="cards" id="cards"></div>
+<aside class="top5"><h3>As mais tocadas</h3><p class="note">Sertanejo nas rádios do Brasil, dezembro de 2026</p><ol id="top"></ol>
+<p class="note">Fonte: <a href="https://maistocadas.mus.br/musicas-sertanejas/" target="_blank" rel="noopener">Mais Tocadas</a></p></aside></div>
+</div></section>
+
+<style>
+.stars{background:#022b5f;color:#fff;--focus:#f8c800}.stars .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:26px}
+.stars .head p{color:#cfe6ff}.arr{display:flex;gap:10px}.arr button{width:48px;height:48px;border-radius:50%;border:2px solid #38a8f0;background:none;color:#fff;font-size:22px;line-height:1}
+.arr button:hover{background:#0858b0}
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.row figure{flex:0 0 clamp(170px,22vw,240px);margin:0;scroll-snap-align:start;position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:#0858b0}
+.row img{width:100%;height:100%;object-fit:cover;display:block}
+.row figcaption{position:absolute;inset:auto 0 0;padding:40px 16px 14px;background:linear-gradient(#0000,#022b5fee);font:800 20px/1.1 "Encode Sans Semi Condensed",sans-serif}
+</style>
+<section class="band stars" id="artistas"><div class="in">
+<div class="head"><div><h2>Artistas na Neto</h2><p>Do Brasil para toda a América Latina.</p></div><div class="arr"><button id="prev" aria-label="Anterior">‹</button><button id="next" aria-label="Próximo">›</button></div></div>
+<div class="row" id="row"></div>
+</div></section>
+
+<style>
+.spons{background:var(--paper)}.spons .head{margin-bottom:26px}.spons .head p{color:inherit}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
+.slots div{aspect-ratio:16/9;border-radius:24px;border:2px dashed light-dark(#8fb8e0,#2f6db0);background:var(--field);display:grid;place-items:center;text-align:center;padding:14px;font:800 20px/1.15 "Encode Sans Semi Condensed",sans-serif;color:light-dark(#0858b0,#8fd0ff);transition:transform .2s,border-color .2s}
+.slots div:hover{transform:translateY(-3px);border-color:#f8c800}.slots small{display:block;font:600 14px/1.3 "Encode Sans",sans-serif;color:light-dark(#4a6a8f,#9fc3e8);margin-top:4px}
+</style>
+<section class="band spons" id="patrocinadores"><div class="in">
+<div class="head"><h2>Patrocinadores</h2><p>As marcas que fazem a Neto acontecer.</p></div>
+<div class="slots"><div><span>Sua marca aqui<small>Espaço para patrocinador</small></span></div><div><span>Sua marca aqui<small>Espaço para patrocinador</small></span></div><div><span>Sua marca aqui<small>Espaço para patrocinador</small></span></div><div><span>Sua marca aqui<small>Espaço para patrocinador</small></span></div></div>
+</div></section>
+
+<style>
+.ads{background:light-dark(#eaf5ff,#04214a);color:var(--ink);overflow:hidden}.ads .in{position:relative}
+.ads .lead{max-width:48ch}.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:18px;margin-top:8px}
+.ways div{border-radius:34px;padding:26px 22px 28px;color:#fff;background:#0858b0}.ways div:nth-child(2){background:#022b5f}.ways div:nth-child(3){background:#38a8f0;color:#022b5f}
+.ways svg{width:64px;height:64px;display:block;margin-bottom:22px}.ways h3{font-size:25px;margin-bottom:8px}
+</style>
+<section class="band ads" id="anuncie"><div class="in">
+<h2>Sua marca na Neto</h2><p class="lead">Três jeitos de falar com quem ouve a rádio.</p>
+<div class="ways">
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="21" y="3" width="22" height="36" rx="11" fill="#f8c800"/><path d="M12 28c0 26 40 26 40 0M32 48v12M21 60h22" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><h3>Spot no ar</h3><p>Seu comercial tocando nos intervalos da programação.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#38a8f0"/><circle cx="32" cy="32" r="12" fill="#f8c800"/><circle cx="32" cy="32" r="3.500" fill="#022b5f"/></svg><h3>Patrocínio de programa</h3><p>Sua marca na abertura e no encerramento do programa.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="8" width="58" height="46" rx="9" fill="#022b5f"/><rect x="10" y="24" width="44" height="23" rx="5" fill="#f8c800"/><circle cx="13" cy="16" r="3" fill="#fff"/><circle cx="22" cy="16" r="3" fill="#fff"/></svg><h3>Banner no site</h3><p>Seu anúncio aqui, na página onde o público dá o play.</p></div>
+</div></div></section>
+
+<style>
+footer{background:#022b5f;color:#fff;padding-bottom:130px!important;--focus:#f8c800}
+footer .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px}
+footer img{width:120px;height:auto;display:block}footer b{font:800 clamp(34px,5vw,52px)/1 "Encode Sans Semi Condensed",sans-serif;display:block;color:#f8c800}
+.who{display:flex;align-items:center;gap:22px}.links{display:flex;flex-wrap:wrap;gap:6px 24px}.links a{min-height:44px;display:flex;align-items:center;font-weight:600}
+.mini{position:fixed;z-index:9;left:50%;bottom:16px;transform:translate(-50%,160%);width:min(560px,calc(100% - 28px));background:#fff;color:#022b5f;border-radius:99px;padding:9px 26px 9px 9px;display:flex;align-items:center;gap:16px;box-shadow:0 10px 34px #01183a66;transition:transform .3s,visibility .3s;visibility:hidden}
+.mini.show{transform:translate(-50%,0);visibility:visible}.mini .play{width:54px;height:54px;box-shadow:none}.mini .play svg{width:25px;height:25px}
+.mini>div:nth-child(2){flex:1;line-height:1.25}.mini strong{font:800 18px/1.2 "Encode Sans Semi Condensed",sans-serif;display:block}.mini .eq{margin:0}
+</style>
+<footer class="band"><div class="in">
+<div class="who"><img src="logo-n.webp" width="576" height="515" alt=""><div><b>Neto FM</b>Tá na Neto, tá demais!</div></div>
+<div class="links" id="links"></div>
+</div></footer>
+<div class="mini" id="mini" data-player><button class="play" aria-label="Ouvir a Neto FM"></button><div><span class="stat note">Web rádio</span><strong class="now">Neto FM</strong></div><div class="eq" aria-hidden="true"></div></div>
+
+<script>{
+/* ===== DADOS DA RÁDIO: preencha aqui ===== */
+const RADIO={
+  stream:'https://stream.zeno.fm/vx2ck59zhd0uv', // link da transmissão
+  whatsapp:'',    // só números com 55 e DDD
+  instagram:'',   // link completo
+  facebook:''     // link completo
+};
+const MOSTRAR_PROGRAMACAO=false; // mude para true quando a grade abaixo for a de verdade
+const GRADE={
+ 'Segunda a sexta':[[0,'Neto na Madrugada','Seleção sem parar para quem está acordado.'],[6,'Acorda, Neto!','Música animada para começar o dia.'],[9,'Manhã Demais','Sucessos e os recados dos ouvintes.'],[12,'Almoço Sertanejo','Do modão ao sertanejo de hoje.'],[14,'Tarde na Neto','Pop, pagode e as novidades da semana.'],[17,'Volta pra Casa','Trilha para o caminho de volta.'],[19,'As Mais Pedidas','Só música escolhida por você.'],[21,'Neto Love','Românticas para fechar a noite.']],
+ 'Sábado':[[0,'Neto na Madrugada','Seleção sem parar para quem está acordado.'],[7,'Sabadão Demais','Para arrumar a casa cantando.'],[11,'Roda de Samba','Samba e pagode até depois do almoço.'],[15,'Esquenta Neto','Os hits que abrem o fim de semana.'],[20,'Baile da Neto','Festa no ar até a meia-noite.']],
+ 'Domingo':[[0,'Baile da Neto','A festa de sábado continua.'],[6,'Domingo de Paz','Músicas calmas para acordar devagar.'],[10,'Churrasco Neto','Sertanejo, samba e pagode.'],[15,'Flashback Neto','Clássicos que todo mundo sabe cantar.'],[19,'Neto Love','Românticas para fechar a semana.']]
+};
+const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
+all('[data-grade]').forEach(e=>e.hidden=!MOSTRAR_PROGRAMACAO);all('[data-zap]').forEach(e=>e.hidden=!RADIO.whatsapp);
+if(MOSTRAR_PROGRAMACAO)all('.stat').forEach(e=>e.textContent='Na programação agora');
+const days=Object.keys(GRADE);
+$('#mini .play').innerHTML=$('#play').innerHTML;
+all('.eq').forEach((e,k)=>e.innerHTML=Array.from({length:k?5:16},(_,i)=>`<i style="animation-delay:-${(i*.37%1.4).toFixed(2)}s;animation-duration:${(.45+i*.23%.5).toFixed(2)}s"></i>`).join(''));
+
+/* programação */
+const clock=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return{d:p.weekday=='Sat'?1:p.weekday=='Sun'?2:0,h:+p.hour}};
+const current=()=>{const c=clock(),l=GRADE[days[c.d]];return{d:c.d,i:l.findLastIndex?l.findLastIndex(x=>x[0]<=c.h):l.filter(x=>x[0]<=c.h).length-1}};
+let tab=current().d;
+const hh=n=>String(n).padStart(2,'0')+'h';
+const draw=()=>{const c=current(),l=GRADE[days[tab]];
+ $('#tabs').innerHTML=days.map((d,i)=>`<button id="dia-${i}" data-i="${i}" aria-pressed="${i==tab}">${d}</button>`).join('');
+ $('#grid').innerHTML=l.map((x,i)=>`<li class="${tab==c.d&&i==c.i?'live':''}"><time>${hh(x[0])} às ${hh(l[i+1]?l[i+1][0]:0)}</time><div><h3>${x[1]}</h3><p>${x[2]}</p></div></li>`).join('');
+ if(MOSTRAR_PROGRAMACAO)all('.now').forEach(e=>e.textContent=GRADE[days[c.d]][c.i][1])};
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(b){tab=+b.dataset.i;draw();$('#dia-'+tab).focus()}};
+draw();setInterval(()=>{if(!$('#tabs').contains(document.activeElement))draw()},60000);
+
+/* player: toca a transmissão; sem link, toca uma batida de demonstração feita no navegador */
+let on=false,audio,ctx,gain,timer,step=0,next=0;
+const say=t=>$('#msg').textContent=t,vol=()=>$('#vol').value/100;
+const ui=v=>{on=v;all('[data-player]').forEach(e=>e.classList.toggle('on',v));all('.play').forEach(e=>e.setAttribute('aria-label',v?'Pausar':'Ouvir a Neto FM'))};
+const tone=(f,t,d,g,type='triangle',f2)=>{const o=ctx.createOscillator(),a=ctx.createGain();o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);a.gain.setValueAtTime(g,t);a.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(a).connect(gain);o.start(t);o.stop(t+d)};
+const chords=[[261.6,329.6,392],[220,261.6,329.6],[174.6,220,261.6],[196,246.9,293.7]],S=60/108/4;
+const beat=()=>{while(next<ctx.currentTime+.2){const s=step%16,c=chords[(step>>4)%4],t=next;
+ if(s%4==0)tone(150,t,.22,.7,'sine',45);if(s%4==2)tone(7000,t,.04,.04,'square');
+ if([0,3,6,10,12].includes(s))tone(c[0]/2,t,.2,.35);if([2,6,9,14].includes(s))c.forEach(f=>tone(f,t,.25,.1));
+ if([0,3,4,7,10,12,15].includes(s))tone(c[(step*2)%3]*2,t,.18,.1,'sine');step++;next+=S}};
+const stop=()=>{if(audio){audio.pause();audio.removeAttribute('src');audio.load();audio=null}clearInterval(timer);if(ctx)ctx.suspend();ui(false);say('')};
+const fail=()=>{stop();say('Não deu para tocar por aqui. Ouça pelo link direto:');const d=$('#direct');d.href=RADIO.stream;d.hidden=false};
+const toggle=()=>{if(on)return stop();
+ if(RADIO.stream){const a=audio=new Audio(RADIO.stream);a.volume=vol();ui(true);say('Conectando...');a.onplaying=()=>{if(a==audio){say('No ar!');if('mediaSession'in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:'Ao vivo',artist:'Neto FM',artwork:[{src:new URL('icon-512.png',location.href).href,sizes:'512x512',type:'image/png'}]})}};a.onerror=()=>{if(a==audio)fail()};a.play().catch(()=>{if(a==audio)fail()});return}
+ try{if(!ctx){ctx=new(window.AudioContext||webkitAudioContext)();gain=ctx.createGain();gain.connect(ctx.destination)}
+ gain.gain.value=vol()*.7;ctx.resume();next=ctx.currentTime+.06;timer=setInterval(beat,60);ui(true);say('Som de demonstração. A transmissão ao vivo entra aqui.')}catch(e){say('Este navegador não conseguiu tocar o som.')}};
+all('.play').forEach(b=>b.onclick=toggle);
+$('#vol').oninput=()=>{if(audio)audio.volume=vol();if(gain)gain.gain.value=vol()*.7};
+const io=new IntersectionObserver(([e])=>$('#mini').classList.toggle('show',!e.isIntersecting));io.observe($('.hero .player'));
+
+/* pedidos */
+const v=id=>$('#'+id).value.trim();
+const lab=()=>{$('#lsong').textContent=v('song')||'Sua música aqui';$('#lname').textContent=v('name')?'para '+v('name'):'na Neto FM'};
+$('#form').oninput=lab;lab();if(RADIO.whatsapp)$('#send').textContent='Preparar pedido no WhatsApp';
+$('#form').onsubmit=async e=>{e.preventDefault();const t=`Oi, Neto FM! Aqui é ${v('name')}${v('city')?', de '+v('city'):''}. Quero ouvir: ${v('song')}.${v('note')?' Recado: '+v('note'):''}`,m=$('#fmsg');
+ if(RADIO.whatsapp){const a=document.createElement('a');a.className='btn';a.target='_blank';a.rel='noopener';a.href='https://wa.me/'+RADIO.whatsapp+'?text='+encodeURIComponent(t);a.textContent='Abrir o WhatsApp e enviar';m.replaceChildren(a);return}
+ try{await navigator.clipboard.writeText(t);m.textContent='Pedido copiado! Cole na conversa com a rádio.'}catch(_){m.textContent=t}};
+
+
+/* notícias: para atualizar, troque os itens desta lista */
+const NOTICIAS=[["Brasil", "Ana Castela", "Ana Castela solta clipe de “Imagina o Trabalho”", "O vídeo faz parte do projeto Fire Arena e foi gravado num clima de teatro, falando de amadurecer no amor.", "Clube FM", "https://www.clube.fm/noticias/categoria/sertanejo", "img/ana-castela-destaque.webp", ["Ana Castela tem novidade para os fãs: a cantora lançou o clipe de “Imagina o Trabalho”, uma das músicas do projeto Fire Arena.", "O vídeo foge do jeitão de show ao vivo. Ele foi gravado num clima de teatro, com cenário e interpretação pensados para contar a história da música, que fala sobre amadurecer no amor e sobre o trabalho que dá manter uma relação.", "A Boiadeira, como Ana é chamada pelos fãs, é uma das vozes mais tocadas do sertanejo atual e virou presença certa nas rádios e nas paradas digitais.", "Aqui na Neto FM, Ana Castela é figurinha carimbada na programação. Fica ligado que tem música dela tocando todo dia!"]], ["Porto Rico", "Bad Bunny", "Bad Bunny é eleito o ícone do ano pela revista Time", "A revista destacou os recordes do cantor em 2026, como os prêmios no Grammy e o show no Super Bowl.", "O Tempo", "https://www.otempo.com.br/entretenimento/2026/12/8/bad-bunny-e-eleito-icone-do-ano-de-2026-por-revista-norte-americana", "img/bad-bunny.webp", ["O porto-riquenho Bad Bunny fechou 2026 com mais um título de peso: a revista americana Time escolheu o cantor como o ícone do ano.", "O anúncio saiu na terça-feira, 8 de dezembro, junto com uma longa entrevista com o artista, que se chama Benito Antonio Martínez Ocasio e tem 32 anos.", "A revista explicou a escolha pelos recordes que ele bateu no ano. Bad Bunny levou três Grammys com o álbum DeBÍ TiRAR MáS FOToS, que se tornou o primeiro disco em espanhol a vencer a categoria de Álbum do Ano. Ele também comandou o show do intervalo do Super Bowl, o quarto mais assistido da história, que rendeu sete prêmios Emmy, o maior número já recebido por uma apresentação desse tipo.", "Na entrevista, o cantor falou sobre as origens dele em Porto Rico e sobre o lugar que ocupa hoje na música. Disse ainda que a arte pode ir além do que uma música pretendia no começo e chegar a muito mais gente do que se imaginava.", "Na Neto FM, Bad Bunny representa a força da música latina, que vai do Brasil para toda a América Latina."]], ["Brasil", "Zezé Di Camargo", "Zezé grava DVD com palco que se mexe", "A letra “M”, de Mirosmar, vira duas torres que giram no palco. No repertório, clássicos e 10 músicas inéditas.", "Conceito Sertanejo", "https://x.com/conceito_sert", "img/zeze-di-camargo-e-luciano-destaque.webp", ["Zezé Di Camargo prepara a gravação de um DVD com um palco fora do comum.", "O principal elemento do cenário é a letra “M”, de Mirosmar, o nome de batismo do cantor. Ela forma duas torres grandes e independentes, que se movimentam e giram durante o show, mudando o desenho do palco ao longo da apresentação.", "No repertório, Zezé vai resgatar sucessos que atravessaram gerações, como “Pior É Te Perder”, “Será que foi Saudade” e “Coração Está em Pedaços”. Além das regravações, o projeto também terá 10 músicas inéditas.", "Ao lado do irmão Luciano, Zezé construiu uma das carreiras mais marcantes da música brasileira. A expectativa agora é pelo lançamento das músicas novas, que a Neto FM vai tocar por aqui."]], ["Porto Rico", "Rauw Alejandro", "Rauw Alejandro lança o single “CANDELA”", "A música nova saiu em 4 de dezembro e fecha um ano cheio de lançamentos do porto-riquenho.", "Apple Music", "https://music.apple.com/us/artist/rauw-alejandro/1107186883", "img/rauw-alejandro.webp", ["Rauw Alejandro tem música nova na praça: o cantor lançou o single “CANDELA” no dia 4 de dezembro.", "A faixa fecha um ano bem movimentado para o porto-riquenho, que soltou vários lançamentos em 2026, como “Tremendo Desastre”, “Suave”, “Aquel diciembre” e “Dando Vueltas”.", "Rauw é um dos nomes mais fortes do reggaeton e da música urbana latina, e costuma aparecer entre os indicados dos principais prêmios da música latina.", "“CANDELA” já está na programação da Neto FM, do Brasil para toda a América Latina."]], ["Brasil", "Renner", "Renner segue em carreira solo e prepara tributo a Rick", "Depois da morte do parceiro, o cantor confirmou o novo caminho e um projeto para homenagear a história da dupla.", "Clube FM", "https://www.clube.fm/noticias/categoria/sertanejo", "img/renner-destaque.webp", ["O cantor Renner confirmou que vai seguir em carreira solo depois da morte do parceiro Rick.", "Rick & Renner formaram uma das duplas mais conhecidas do sertanejo, com sucessos que marcaram gerações de fãs pelo Brasil.", "Além da nova fase, Renner anunciou um projeto especial para homenagear a história da dupla e o legado do companheiro de palco.", "A Neto FM deseja força ao Renner nesse novo caminho e segue tocando os clássicos de Rick & Renner."]], ["Colômbia", "Karol G", "Karol G solta remix de “altafarra” com La Obsesión", "O lançamento de 3 de dezembro chega no embalo do álbum “No Me Arrepiento de Sentir Tanto”.", "Amazon Music", "https://music.amazon.com/artists/B00FN5IY46/karol-g", "img/karol-g.webp", ["Karol G segue a todo vapor: no dia 3 de dezembro, a colombiana lançou o remix de “altafarra”, com participação de La Obsesión.", "O lançamento chega no embalo do álbum “No Me Arrepiento de Sentir Tanto”, que Karol lançou em 2026 e que reúne singles como “BbY WOW”.", "Nascida em Medellín, Karol G é uma das maiores estrelas da música latina. Em 2026, ela também entrou para a história ao ser a primeira artista latina a encabeçar o festival Coachella, nos Estados Unidos.", "Aqui na Neto FM, a Bichota tem lugar garantido na programação latina."]], ["Brasil", "Guilherme & Santiago", "Guilherme, da dupla com Santiago, é picado por escorpião", "O cantor tomava banho numa fazenda em Goiás, precisou de atendimento médico e já contou o susto nas redes.", "BNews", "https://bnews.com.br/noticias/entretenimento/cantor-sertanejo-e-picado-por-escorpiao-durante-banho-e-precisa-de-atendimento-medico.html", "img/guilherme-e-santiago-destaque.webp", ["Que susto! Guilherme, da dupla com Santiago, foi picado por um escorpião enquanto tomava banho numa fazenda em Santa Cruz de Goiás, no interior goiano.", "O cantor contou o caso nas redes sociais no domingo (27). Segundo ele, o escorpião era tão pequeno, do tamanho de um cisco, que ele nem viu o bicho, mas sentiu a picada na hora.", "Guilherme foi atendido num hospital da cidade, recebeu anestésico e teve que ficar seis horas em observação. Depois, foi para a casa do irmão.", "O sertanejo tranquilizou os fãs, disse que deu tudo certo e que já até tinha almoçado. Bem-humorado, brincou que não aconteceu nada com ele, e quem morreu foi o escorpião. A Neto FM deseja melhoras ao Guilherme!"]], ["México", "Peso Pluma", "Peso Pluma e Tito Double P no topo com “Dinastía”", "O álbum da dupla de primos estreou em primeiro lugar na parada de álbuns latinos da Billboard.", "Deezer", "https://www.deezer.com/us/artist/80365122", "img/peso-pluma.webp", ["Peso Pluma está no topo: o álbum “Dinastía”, gravado com o primo Tito Double P, estreou em primeiro lugar na parada Top Latin Albums da Billboard e chegou ao 6º lugar da Billboard 200, a principal lista de álbuns dos Estados Unidos.", "O disco foi inspirado na parceria entre os dois primos e mostra a força da família no som que eles fazem.", "Antes disso, no fim de 2025, o mexicano recebeu o primeiro Vanguard Award da história do Billboard Latin Music Awards.", "Nascido em Zapopan, no México, Peso Pluma mistura os corridos com influências da música urbana, como o trap. Na Neto FM, os corridos têm vez na programação!"]], ["Brasil", "Simaria", "Simaria fala da volta solo e da relação com Simone", "A cantora detalhou o retorno aos palcos e disse que está tudo bem com a irmã, Simone Mendes.", "Clube FM", "https://www.clube.fm/noticias/categoria/sertanejo", "img/simaria-destaque.webp", ["Simaria está de volta! A cantora deu detalhes do retorno aos palcos em carreira solo.", "Ela também falou da relação com a irmã, Simone Mendes, e garantiu que a convivência entre as duas está muito boa.", "As irmãs fizeram sucesso juntas por anos na dupla Simone & Simaria, uma das mais populares do sertanejo. Depois da separação da dupla, Simone seguiu carreira solo, e agora é a vez de Simaria voltar com força.", "A Neto FM está na torcida por essa nova fase da Simaria."]], ["Porto Rico", "Bad Bunny", "Bad Bunny é o mais ouvido do mundo no Spotify de novo", "É a quinta vez que ele fica no topo, com mais de 19,5 bilhões de plays em 2026, mesmo sem música nova.", "Mega Hits", "https://megahits.fm/mega-news/18942/bad-bunny-conquista-o-titulo-de-icone-do-ano-de-2026", "img/bad-bunny.webp", ["Bad Bunny é de novo o artista mais ouvido do mundo no Spotify. Em 2026, ele ficou no topo pela quinta vez na carreira.", "Foram mais de 19,5 bilhões de reproduções no ano. E o mais impressionante: tudo isso sem lançar nenhuma música nova em 2026.", "A turnê mundial dele também foi um sucesso e vendeu cerca de 3,1 milhões de ingressos.", "O cantor comemorou o resultado nas redes sociais, com uma mensagem emocionada para os fãs. Bad Bunny tem lugar garantido na programação latina da Neto FM!"]], ["Brasil", "Ruan & Leandro", "Ruan & Leandro revisitam hits em “De Volta Ao Lar”", "Gravado em Americana (SP), terra da dupla, o projeto traz medleys com sucessos de Zé Neto & Cristiano e Munhoz & Mariano.", "Conceito Sertanejo", "https://conceitosertanejo.com.br/categoria/lancamento/", "img/ruan-e-leandro-destaque.webp", ["Ruan & Leandro lançaram um novo capítulo do audiovisual “De Volta Ao Lar”, gravado em Americana, no interior de São Paulo, a cidade natal da dupla.", "Dessa vez, os dois mergulham na memória do sertanejo com dois medleys de sucessos que marcaram a formação da dupla. Num deles, cantam “Você Não É Ela” e “Status Que Eu Não Queria”, conhecidas nas vozes de Zé Neto & Cristiano. No outro, “Sonho Bom” e “Balada Louca”, sucessos de Munhoz & Mariano.", "O projeto começou com “Fofoca do Ano”, parceria com Danilo & Davi, que abriu oficialmente o audiovisual e marcou a nova fase dos artistas.", "Os sucessos de Ruan & Leandro estão na programação da Neto FM!"]]];
+const MAIS=[["Bala Alojada", "Gusttavo Lima"], ["Cadeira Cativa", "Zé Neto e Cristiano"], ["Direitos Iguais", "Simone Mendes"], ["Irmão da Lua, Amigo das Estrelas", "Zezé Di Camargo"], ["Peão Todo Tatuado", "Jeninho e Mariana Fagundes"]];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const COR=['linear-gradient(135deg,#f8c800,#ffd84a)','linear-gradient(135deg,#38a8f0,#7cccff)','linear-gradient(135deg,#f4459a,#ffc928)','linear-gradient(135deg,#7cccff,#f8c800)'];
+$('#cards').innerHTML=NOTICIAS.map((n,k)=>`<button class="card" data-k="${k}"><div class="cv${n[6]?' ph':''}" style="background:${n[6]?`#022b5f url(${esc(n[6])}) center 20%/cover`:COR[k%4]}"><i style="width:120px;height:120px;right:-30px;top:-30px"></i><i style="width:56px;height:56px;right:70px;top:46px"></i><span>${esc(n[0])}</span><b>${esc(n[1])}</b></div><div class="cb"><h3>${esc(n[2])}</h3><p>${esc(n[3])}</p><small>Ler notícia →</small></div></button>`).join('');
+$('#top').innerHTML=MAIS.map((m,i)=>`<li><em>${i+1}</em><div><strong>${esc(m[0])}</strong><span>${esc(m[1])}</span></div></li>`).join('');
+
+const ART=[["ana-castela", "Ana Castela"], ["lucas-lm", "Lucas LM"], ["yudi", "Yudi"], ["guilherme-e-santiago", "Guilherme & Santiago"], ["ruan-e-leandro", "Ruan & Leandro"], ["simaria", "Simaria"], ["simone-mendes", "Simone Mendes"], ["zeze-di-camargo-e-luciano", "Zezé Di Camargo & Luciano"], ["gusttavo-lima", "Gusttavo Lima"], ["luan-santana", "Luan Santana"], ["luan-pereira", "Luan Pereira"], ["leo-foguete", "Léo Foguete"], ["pedrinho-z", "Pedrinho Z"], ["duda-bertelli", "Duda Bertelli"], ["rauw-alejandro", "Rauw Alejandro"], ["bad-bunny", "Bad Bunny"], ["camila-cabello", "Camila Cabello"], ["daddy-yankee", "Daddy Yankee"], ["j-balvin", "J Balvin"], ["karol-g", "Karol G"], ["maluma", "Maluma"], ["peso-pluma", "Peso Pluma"]];
+$('#row').innerHTML=ART.map(a=>`<figure><img src="img/${esc(a[0])}.webp" alt="${esc(a[1])}" loading="lazy" width="800" height="1000"><figcaption>${esc(a[1])}</figcaption></figure>`).join('');
+const go=d=>$('#row').scrollBy({left:d*$('#row figure').offsetWidth*2,behavior:'smooth'});$('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
+const dlg=$('#ler');
+const abrir=k=>{const n=NOTICIAS[k];if(!n)return;$('#dh').style.backgroundImage=n[6]?`url(${n[6]})`:COR[k%4];$('#dtag').textContent=n[0]+' · '+n[1];$('#dt').textContent=n[2];
+ $('#dtxt').replaceChildren(...n[7].map(t=>{const p=document.createElement('p');p.textContent=t;return p}));
+ const a=document.createElement('a');a.href=n[5];a.target='_blank';a.rel='noopener';a.textContent=n[4];$('#dsrc').replaceChildren('Fonte: ',a,'. Texto da redação Neto FM.');
+ try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}};
+$('#cards').onclick=e=>{const b=e.target.closest('.card');if(b)abrir(+b.dataset.k)};
+$('#fechar').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+/* mural do topo: troca as fotos a cada 10 segundos */
+{const F=[...document.querySelectorAll('#wall figure')];let at=0;
+ const put=(f,a)=>{f.querySelector('img').src='img/'+a[0]+'.webp';f.querySelector('img').alt=a[1];f.querySelector('figcaption').textContent=a[1]};
+ F.forEach((f,i)=>put(f,ART[i%ART.length]));at=F.length;
+ const pre=a=>{const i=new Image();i.src='img/'+a[0]+'.webp'};
+ setInterval(()=>{F.forEach((f,i)=>{const a=ART[(at+i)%ART.length];pre(a);setTimeout(()=>{f.classList.add('fade');setTimeout(()=>{put(f,a);f.classList.remove('fade')},600)},i*180)});at+=F.length},10000);}
+/* contatos */
+const L=[['WhatsApp',RADIO.whatsapp&&'https://wa.me/'+RADIO.whatsapp],['Instagram',RADIO.instagram],['Facebook',RADIO.facebook]].filter(x=>x[1]);
+$('#links').innerHTML=L.length?L.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join(''):'';
+if('serviceWorker'in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}</script></body></html>
